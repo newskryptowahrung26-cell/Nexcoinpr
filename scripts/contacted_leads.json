@@ -5303,5 +5303,125 @@
     "email": "press@clash.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-11-27T17:45:25.642Z"
+  },
+  {
+    "id": "9242",
+    "brand": "Corn2",
+    "name": "Corn (CORN)",
+    "email": "press@corn2.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:28:32.933Z"
+  },
+  {
+    "id": "9243",
+    "brand": "Spdr",
+    "name": "SPDR S&P 500 Tokenized ETF (Ondo) (SPYON)",
+    "email": "press@spdr.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:28:43.832Z"
+  },
+  {
+    "id": "9244",
+    "brand": "Mobilecoin",
+    "name": "MobileCoin (MOB)",
+    "email": "press@mobilecoin.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:28:54.635Z"
+  },
+  {
+    "id": "9245",
+    "brand": "Lorenzo",
+    "name": "Lorenzo Protocol (BANK)",
+    "email": "press@lorenzo.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:29:05.931Z"
+  },
+  {
+    "id": "9246",
+    "brand": "Radicle",
+    "name": "Radworks (RAD)",
+    "email": "press@radicle.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:29:17.199Z"
+  },
+  {
+    "id": "9248",
+    "brand": "Dodo",
+    "name": "DODO (DODO)",
+    "email": "press@dodo.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:29:28.096Z"
+  },
+  {
+    "id": "9249",
+    "brand": "Trader",
+    "name": "LFJ (JOE)",
+    "email": "press@trader.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:29:39.030Z"
+  },
+  {
+    "id": "9250",
+    "brand": "Dovu",
+    "name": "DOVU (DOVU)",
+    "email": "press@dovu.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:29:49.883Z"
+  },
+  {
+    "id": "9251",
+    "brand": "Saakuru",
+    "name": "Saakuru (SKR)",
+    "email": "press@saakuru.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:00.888Z"
+  },
+  {
+    "id": "9253",
+    "brand": "Stbl",
+    "name": "STBL (STBL)",
+    "email": "press@stbl.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:11.753Z"
+  },
+  {
+    "id": "9254",
+    "brand": "Saucerswap",
+    "name": "SaucerSwap (SAUCE)",
+    "email": "press@saucerswap.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:22.591Z"
+  },
+  {
+    "id": "9255",
+    "brand": "Lagrange",
+    "name": "Lagrange (LA)",
+    "email": "press@lagrange.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:33.504Z"
+  },
+  {
+    "id": "9256",
+    "brand": "Bone",
+    "name": "Bone ShibaSwap (BONE)",
+    "email": "press@bone.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:45.883Z"
+  },
+  {
+    "id": "9257",
+    "brand": "Ninja",
+    "name": "Ninja Squad (NST)",
+    "email": "press@ninja.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:30:56.728Z"
+  },
+  {
+    "id": "9258",
+    "brand": "Locus",
+    "name": "Locus Chain (LOCUS)",
+    "email": "press@locus.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-28T16:31:07.758Z"
   }
 ]
