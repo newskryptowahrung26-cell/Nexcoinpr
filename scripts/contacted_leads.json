@@ -5423,5 +5423,125 @@
     "email": "press@locus.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-11-28T16:31:07.758Z"
+  },
+  {
+    "id": "9259",
+    "brand": "Hunt",
+    "name": "HUNT (HUNT)",
+    "email": "press@hunt.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:36:30.080Z"
+  },
+  {
+    "id": "9260",
+    "brand": "Wise",
+    "name": "WISE (WISE)",
+    "email": "press@wise.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:36:40.815Z"
+  },
+  {
+    "id": "9261",
+    "brand": "Zentry",
+    "name": "Zentry (ZENT)",
+    "email": "press@zentry.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:36:51.597Z"
+  },
+  {
+    "id": "9262",
+    "brand": "Manifesting",
+    "name": "Manifesting (MANIFEST)",
+    "email": "press@manifesting.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:02.246Z"
+  },
+  {
+    "id": "9263",
+    "brand": "Swftcoin",
+    "name": "SwftCoin (SWFTC)",
+    "email": "press@swftcoin.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:12.999Z"
+  },
+  {
+    "id": "9264",
+    "brand": "Stablr",
+    "name": "StablR Euro (EURR)",
+    "email": "press@stablr.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:24.041Z"
+  },
+  {
+    "id": "9265",
+    "brand": "Fake",
+    "name": "Fake World Assets (FWA)",
+    "email": "press@fake.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:34.742Z"
+  },
+  {
+    "id": "9266",
+    "brand": "Bluwhale",
+    "name": "Bluwhale (BLUAI)",
+    "email": "press@bluwhale.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:45.486Z"
+  },
+  {
+    "id": "9267",
+    "brand": "Ponke",
+    "name": "PONKE (PONKE)",
+    "email": "press@ponke.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:37:56.244Z"
+  },
+  {
+    "id": "9268",
+    "brand": "Storj",
+    "name": "Storj (STORJ)",
+    "email": "press@storj.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:38:06.975Z"
+  },
+  {
+    "id": "9269",
+    "brand": "Robinhood",
+    "name": "Robinhood tokenized stock (xStock) (HOODX)",
+    "email": "press@robinhood.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:38:17.863Z"
+  },
+  {
+    "id": "9270",
+    "brand": "Mimatic",
+    "name": "MAI (MIMATIC)",
+    "email": "press@mimatic.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:38:28.617Z"
+  },
+  {
+    "id": "9271",
+    "brand": "Infinex",
+    "name": "Infinex (INX)",
+    "email": "press@infinex.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:38:39.357Z"
+  },
+  {
+    "id": "9272",
+    "brand": "Alpha",
+    "name": "Alpha Quark Token (AQT)",
+    "email": "press@alpha.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:38:50.104Z"
+  },
+  {
+    "id": "9274",
+    "brand": "Katana",
+    "name": "Katana Network (KAT)",
+    "email": "press@katana.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-11-29T16:39:00.804Z"
   }
 ]
