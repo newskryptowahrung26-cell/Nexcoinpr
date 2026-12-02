@@ -2,50 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/bybits-14-billion-hack-postmortem-is-ready-you-wont-get-to-see-it</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Sterling today: Pound edges higher as risk rebound offsets Fed repricing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/binance-founder-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/emerging-markets-will-overtake-developed-economies-by-2034-report-says</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Emerging markets will overtake developed economies by 2034, report says</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under</loc>
     <news:news>
       <news:publication>
@@ -65,6 +21,28 @@
       </news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
       <news:title>FX options set to expire at New York cut on Nov. 30</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/us-senate-committee-signs-off-on-trumps-sec-picks-on-way-to-final-confirmat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/us-treasury-yields-jump-10-year-tops-5-after-equity-rally-hot-economic-data</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data</news:title>
     </news:news>
   </url>
 </urlset>
