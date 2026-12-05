@@ -6023,5 +6023,125 @@
     "email": "press@trustaai.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-04T16:33:56.755Z"
+  },
+  {
+    "id": "9337",
+    "brand": "Adex",
+    "name": "AdEx (ADX)",
+    "email": "press@adex.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:40:14.737Z"
+  },
+  {
+    "id": "9338",
+    "brand": "Invesco",
+    "name": "Invesco QQQ Tokenized ETF (Ondo) (QQQON)",
+    "email": "press@invesco.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:40:25.517Z"
+  },
+  {
+    "id": "9339",
+    "brand": "Olaxbt",
+    "name": "OlaXBT (AIO)",
+    "email": "press@olaxbt.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:40:36.345Z"
+  },
+  {
+    "id": "9340",
+    "brand": "Qfs",
+    "name": "QFS GOLDEN (QFS)",
+    "email": "press@qfs.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:40:47.129Z"
+  },
+  {
+    "id": "9341",
+    "brand": "Heima",
+    "name": "Heima (HEI)",
+    "email": "press@heima.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:40:57.925Z"
+  },
+  {
+    "id": "9342",
+    "brand": "Alephium",
+    "name": "Alephium (ALPH)",
+    "email": "press@alephium.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:41:08.750Z"
+  },
+  {
+    "id": "9343",
+    "brand": "Mbg",
+    "name": "MBG By Multibank Group ($MBG)",
+    "email": "press@mbg.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:41:19.931Z"
+  },
+  {
+    "id": "9344",
+    "brand": "Oraichain",
+    "name": "Oraichain Token (ORAI)",
+    "email": "press@oraichain.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:41:31.002Z"
+  },
+  {
+    "id": "9345",
+    "brand": "Idlemine",
+    "name": "IdleMine (IDLE)",
+    "email": "press@idlemine.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:41:42.158Z"
+  },
+  {
+    "id": "9346",
+    "brand": "Assemble",
+    "name": "Assemble Protocol (ASM)",
+    "email": "press@assemble.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:41:52.947Z"
+  },
+  {
+    "id": "9347",
+    "brand": "Firmachain",
+    "name": "Firmachain (FCT)",
+    "email": "press@firmachain.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:42:04.053Z"
+  },
+  {
+    "id": "9348",
+    "brand": "Autonolas",
+    "name": "Autonolas (OLAS)",
+    "email": "press@autonolas.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:42:15.018Z"
+  },
+  {
+    "id": "9349",
+    "brand": "Wolfsafepoorpeople",
+    "name": "WolfSafePoorPeople (WSPP)",
+    "email": "press@wolfsafepoorpeople.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:42:25.842Z"
+  },
+  {
+    "id": "9350",
+    "brand": "Kerneldao",
+    "name": "KernelDAO (KERNEL)",
+    "email": "press@kerneldao.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:42:36.999Z"
+  },
+  {
+    "id": "9351",
+    "brand": "Trac",
+    "name": "TRAC (Ordinals) (TRAC)",
+    "email": "press@trac.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-05T16:42:47.972Z"
   }
 ]
