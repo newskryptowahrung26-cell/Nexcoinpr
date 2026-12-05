@@ -2,28 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/us-senate-committee-signs-off-on-trumps-sec-picks-on-way-to-final-confirmat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/us-treasury-yields-jump-10-year-tops-5-after-equity-rally-hot-economic-data</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/us-says-ai-discoveries-affect-cryptography-in-use-is-bitcoins-math-at-risk</loc>
     <news:news>
       <news:publication>
@@ -54,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>Dollar retreats from 20-month high after US jobs data dents rate hike bets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/bitcoin-down-138-at-41399</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Bitcoin down 13.8% at $41,399</news:title>
     </news:news>
   </url>
 </urlset>
