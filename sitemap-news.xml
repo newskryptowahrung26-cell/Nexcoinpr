@@ -2,28 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/us-says-ai-discoveries-affect-cryptography-in-use-is-bitcoins-math-at-risk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-hits-20-mth-high-on-rate-hike-bets-yen-on-intervention-watch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Dollar hits 20-mth high on rate hike bets; yen on intervention watch</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/dollar-retreats-from-20-month-high-after-us-jobs-data-dents-rate-hike-bets</loc>
     <news:news>
       <news:publication>
@@ -43,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Bitcoin down 13.8% at $41,399</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/us-treasury-yields-fall-after-shock-payrolls-contraction</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>U.S. Treasury yields fall after shock payrolls contraction</news:title>
     </news:news>
   </url>
 </urlset>
