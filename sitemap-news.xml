@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-retreats-from-20-month-high-after-us-jobs-data-dents-rate-hike-bets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Dollar retreats from 20-month high after US jobs data dents rate hike bets</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/bitcoin-down-138-at-41399</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>U.S. Treasury yields fall after shock payrolls contraction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>BofA recommends selling AUD/NZD ahead of central bank meetings</news:title>
     </news:news>
   </url>
 </urlset>
