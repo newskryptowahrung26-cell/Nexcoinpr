@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/bitcoin-down-138-at-41399</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Bitcoin down 13.8% at $41,399</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/us-treasury-yields-fall-after-shock-payrolls-contraction</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-07</news:publication_date>
       <news:title>BofA recommends selling AUD/NZD ahead of central bank meetings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-deci</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Canadian dollar steadies as oil weighs, traders await central bank rate decisions</news:title>
     </news:news>
   </url>
 </urlset>
