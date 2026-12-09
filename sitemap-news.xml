@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/us-treasury-yields-fall-after-shock-payrolls-contraction</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>U.S. Treasury yields fall after shock payrolls contraction</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Canadian dollar steadies as oil weighs, traders await central bank rate decisions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/short-term-us-treasury-yields-turn-higher-as-fed-signals-more-rate-hikes-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027</news:title>
     </news:news>
   </url>
 </urlset>
