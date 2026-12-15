@@ -2,28 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-pauses-below-21-month-high-yet-eyes-7th-weekly-win</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Dollar pauses below 21-month high yet eyes 7th weekly win</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.nexcoinpr.agency/news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Bitcoin in the AI age: How real is the attack vector?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks</loc>
     <news:news>
       <news:publication>
@@ -32,6 +10,17 @@
       </news:publication>
       <news:publication_date>2026-12-13</news:publication_date>
       <news:title>Goldman explains how to position in FX for more frequent growth shocks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/dollar-climbs-to-kick-off-key-week-marked-by-europe-uk-and-japan-rate-decis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15</news:publication_date>
+      <news:title>Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions</news:title>
     </news:news>
   </url>
 </urlset>
