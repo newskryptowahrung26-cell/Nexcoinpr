@@ -23,4 +23,15 @@
       <news:title>Dollar halts primary rally after mixed U.S. producer inflation report</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/dollar-holds-gains-after-flat-us-retail-sales-sterling-slips-on-soft-uk-cpi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI</news:title>
+    </news:news>
+  </url>
 </urlset>
