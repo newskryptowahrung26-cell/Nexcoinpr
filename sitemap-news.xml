@@ -34,4 +34,15 @@
       <news:title>Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/dollar-holds-near-21-month-high-euro-pound-at-18-month-lows-before-rate-cal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls</news:title>
+    </news:news>
+  </url>
 </urlset>
