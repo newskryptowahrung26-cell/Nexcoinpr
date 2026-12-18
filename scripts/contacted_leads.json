@@ -7583,5 +7583,125 @@
     "email": "press@ready.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-17T14:46:41.320Z"
+  },
+  {
+    "id": "9548",
+    "brand": "Archloot",
+    "name": "ArchLoot (ALT)",
+    "email": "press@archloot.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:29:38.298Z"
+  },
+  {
+    "id": "9549",
+    "brand": "Measurable",
+    "name": "Measurable Data Token (MDT)",
+    "email": "press@measurable.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:29:50.059Z"
+  },
+  {
+    "id": "9550",
+    "brand": "Openloot",
+    "name": "OPENLOOT (OL)",
+    "email": "press@openloot.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:00.908Z"
+  },
+  {
+    "id": "9551",
+    "brand": "Xion",
+    "name": "Verona (prev. XION) (VERONA)",
+    "email": "press@xion.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:11.730Z"
+  },
+  {
+    "id": "9552",
+    "brand": "Kango",
+    "name": "Kango (KANGO)",
+    "email": "press@kango.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:22.527Z"
+  },
+  {
+    "id": "9553",
+    "brand": "Xpla",
+    "name": "XPLA (XPLA)",
+    "email": "press@xpla.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:33.619Z"
+  },
+  {
+    "id": "9554",
+    "brand": "Smardex",
+    "name": "SmarDex (SDEX)",
+    "email": "press@smardex.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:44.451Z"
+  },
+  {
+    "id": "9555",
+    "brand": "Bitshares",
+    "name": "BitShares (BTS)",
+    "email": "press@bitshares.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:30:55.279Z"
+  },
+  {
+    "id": "9556",
+    "brand": "Mileverse",
+    "name": "MileVerse (MVC)",
+    "email": "press@mileverse.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:06.115Z"
+  },
+  {
+    "id": "9557",
+    "brand": "Xmaquina",
+    "name": "XMAQUINA (DEUS)",
+    "email": "press@xmaquina.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:16.802Z"
+  },
+  {
+    "id": "9558",
+    "brand": "Jager",
+    "name": "Jager Hunter (JAGER)",
+    "email": "press@jager.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:27.559Z"
+  },
+  {
+    "id": "9559",
+    "brand": "Babyboomtoken",
+    "name": "BabyBoomToken (BBT)",
+    "email": "press@babyboomtoken.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:38.441Z"
+  },
+  {
+    "id": "9560",
+    "brand": "Usdl",
+    "name": "USDL Stablecoin (USDL)",
+    "email": "press@usdl.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:49.173Z"
+  },
+  {
+    "id": "9561",
+    "brand": "Elephant",
+    "name": "Elephant Money Stable (TRUNK)",
+    "email": "press@elephant.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:31:59.904Z"
+  },
+  {
+    "id": "9562",
+    "brand": "Manyu2",
+    "name": "Manyu (MANYU)",
+    "email": "press@manyu2.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-18T14:32:10.717Z"
   }
 ]
