@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-holds-near-21-month-high-euro-pound-at-18-month-lows-before-rate-cal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/yen-pares-gains-dollar-stable-after-fresh-boj-rate-hike</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-19</news:publication_date>
       <news:title>Loonie rises on better-than-expected retail sales, but set for a weekly loss</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>Canadian dollar set for best day in over two weeks as greenback halts rally</news:title>
     </news:news>
   </url>
 </urlset>
