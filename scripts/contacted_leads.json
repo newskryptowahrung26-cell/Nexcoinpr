@@ -7943,5 +7943,125 @@
     "email": "press@monbasecoin.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-20T13:57:22.399Z"
+  },
+  {
+    "id": "9598",
+    "brand": "Lazio",
+    "name": "Lazio Fan Token (LAZIO)",
+    "email": "press@lazio.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:22:38.168Z"
+  },
+  {
+    "id": "9599",
+    "brand": "Manchester",
+    "name": "Manchester City Fan Token (CITY)",
+    "email": "press@manchester.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:22:48.995Z"
+  },
+  {
+    "id": "9600",
+    "brand": "Vestra",
+    "name": "Vestra DAO (VSTR1)",
+    "email": "press@vestra.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:22:59.884Z"
+  },
+  {
+    "id": "9601",
+    "brand": "Atletico",
+    "name": "Atletico Madrid Fan Token (ATM)",
+    "email": "press@atletico.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:23:10.716Z"
+  },
+  {
+    "id": "9602",
+    "brand": "Platon",
+    "name": "PlatON Network (LAT)",
+    "email": "press@platon.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:23:21.524Z"
+  },
+  {
+    "id": "9603",
+    "brand": "Agoric",
+    "name": "Agoric (BLD)",
+    "email": "press@agoric.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:23:32.492Z"
+  },
+  {
+    "id": "9604",
+    "brand": "Roam",
+    "name": "Roam (ROAM)",
+    "email": "press@roam.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:23:43.391Z"
+  },
+  {
+    "id": "9605",
+    "brand": "Natix",
+    "name": "NATIX Network (NATIX)",
+    "email": "press@natix.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:23:54.256Z"
+  },
+  {
+    "id": "9606",
+    "brand": "Pear",
+    "name": "Pear Protocol (PEAR)",
+    "email": "press@pear.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:05.332Z"
+  },
+  {
+    "id": "9607",
+    "brand": "Konet",
+    "name": "KONET (KONET)",
+    "email": "press@konet.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:16.238Z"
+  },
+  {
+    "id": "9608",
+    "brand": "Rayls",
+    "name": "Rayls (RLS)",
+    "email": "press@rayls.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:27.024Z"
+  },
+  {
+    "id": "9609",
+    "brand": "Humans",
+    "name": "Humans.ai (HEART)",
+    "email": "press@humans.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:37.813Z"
+  },
+  {
+    "id": "9610",
+    "brand": "Amaterasu",
+    "name": "AMATERASU OMIKAMI (OMIKAMI)",
+    "email": "press@amaterasu.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:48.633Z"
+  },
+  {
+    "id": "9611",
+    "brand": "Pussfi",
+    "name": "PussFi (PUSS)",
+    "email": "press@pussfi.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:24:59.494Z"
+  },
+  {
+    "id": "9612",
+    "brand": "Vertcoin",
+    "name": "Vertcoin (VTC)",
+    "email": "press@vertcoin.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-21T17:25:10.611Z"
   }
 ]
