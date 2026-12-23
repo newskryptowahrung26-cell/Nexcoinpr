@@ -8183,5 +8183,125 @@
     "email": "press@sharp.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-22T15:26:33.223Z"
+  },
+  {
+    "id": "9629",
+    "brand": "Unstable",
+    "name": "Unstable Coin (usduc.xyz) (USDUC)",
+    "email": "press@unstable.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:19:48.394Z"
+  },
+  {
+    "id": "9630",
+    "brand": "Vulcan",
+    "name": "Vulcan Forged LAVA (LAVA)",
+    "email": "press@vulcan.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:19:59.579Z"
+  },
+  {
+    "id": "9631",
+    "brand": "Bigone",
+    "name": "BigONE Token (ONE)",
+    "email": "press@bigone.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:20:10.750Z"
+  },
+  {
+    "id": "9632",
+    "brand": "Hashpack",
+    "name": "HashPack (PACK)",
+    "email": "press@hashpack.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:20:22.246Z"
+  },
+  {
+    "id": "9633",
+    "brand": "Suins",
+    "name": "SuiNS Token (NS)",
+    "email": "press@suins.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:20:33.478Z"
+  },
+  {
+    "id": "9634",
+    "brand": "Zenchain",
+    "name": "ZenChain (ZTC)",
+    "email": "press@zenchain.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:20:44.469Z"
+  },
+  {
+    "id": "9635",
+    "brand": "Manadia",
+    "name": "Manadia (UMXM)",
+    "email": "press@manadia.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:20:56.026Z"
+  },
+  {
+    "id": "9636",
+    "brand": "Hara",
+    "name": "Hara Token (HART)",
+    "email": "press@hara.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:21:07.164Z"
+  },
+  {
+    "id": "9637",
+    "brand": "Minutes",
+    "name": "Minutes Network Token (MNTX)",
+    "email": "press@minutes.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:21:18.189Z"
+  },
+  {
+    "id": "9638",
+    "brand": "Hana",
+    "name": "Hana Network (HANA)",
+    "email": "press@hana.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:21:29.408Z"
+  },
+  {
+    "id": "9639",
+    "brand": "Vebetterdao",
+    "name": "VeBetterDAO (B3TR)",
+    "email": "press@vebetterdao.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:21:40.273Z"
+  },
+  {
+    "id": "9640",
+    "brand": "Alex",
+    "name": "ALEX Lab (ALEX)",
+    "email": "press@alex.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:21:51.446Z"
+  },
+  {
+    "id": "9641",
+    "brand": "Republic",
+    "name": "Ren (REN)",
+    "email": "press@republic.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:22:02.541Z"
+  },
+  {
+    "id": "9642",
+    "brand": "Usdc",
+    "name": "USDC (Wormhole) SUI (USDC)",
+    "email": "press@usdc.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:22:13.685Z"
+  },
+  {
+    "id": "9643",
+    "brand": "Maverick",
+    "name": "Maverick Token (MAV)",
+    "email": "press@maverick.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-23T15:22:24.849Z"
   }
 ]
