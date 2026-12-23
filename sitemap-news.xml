@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Canadian dollar set for best day in over two weeks as greenback halts rally</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/us-dollar-weakens-amid-increased-risk-appetite-upcoming-inflation-data</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-22</news:publication_date>
       <news:title>Dollar stabilizes around 21-month peak ahead of U.S. inflation data</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Sterling today: Pound slips as dollar firms before U.S. inflation data</news:title>
     </news:news>
   </url>
 </urlset>
