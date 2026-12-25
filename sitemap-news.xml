@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-stabilizes-around-21-month-peak-ahead-of-us-inflation-data</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>Dollar stabilizes around 21-month peak ahead of U.S. inflation data</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>RBI sells net $23.8B in forex market in October</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Chinese yuan weakens as U.S. chip restrictions spur trade war fears</news:title>
     </news:news>
   </url>
 </urlset>
