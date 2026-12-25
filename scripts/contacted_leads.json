@@ -8423,5 +8423,125 @@
     "email": "press@borgy.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-24T15:15:56.741Z"
+  },
+  {
+    "id": "9660",
+    "brand": "Electra",
+    "name": "Electra Protocol (XEP)",
+    "email": "press@electra.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:19:25.376Z"
+  },
+  {
+    "id": "9661",
+    "brand": "Whale",
+    "name": "WHALE (WHALE)",
+    "email": "press@whale.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:19:36.478Z"
+  },
+  {
+    "id": "9663",
+    "brand": "Tectum",
+    "name": "Tectum (TET)",
+    "email": "press@tectum.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:19:47.244Z"
+  },
+  {
+    "id": "9664",
+    "brand": "Cheqd",
+    "name": "CHEQD Network (CHEQ)",
+    "email": "press@cheqd.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:19:58.204Z"
+  },
+  {
+    "id": "9665",
+    "brand": "Rss3",
+    "name": "RSS3 (RSS3)",
+    "email": "press@rss3.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:20:09.000Z"
+  },
+  {
+    "id": "9666",
+    "brand": "Football",
+    "name": "Football Coin (XFC)",
+    "email": "press@football.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:20:19.707Z"
+  },
+  {
+    "id": "9667",
+    "brand": "Laqira",
+    "name": "Laqira Protocol (LQR)",
+    "email": "press@laqira.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:20:30.504Z"
+  },
+  {
+    "id": "9668",
+    "brand": "Pipe",
+    "name": "Pipe Network (PIPE)",
+    "email": "press@pipe.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:20:41.403Z"
+  },
+  {
+    "id": "9669",
+    "brand": "Alephim",
+    "name": "aleph.im (ALEPH)",
+    "email": "press@alephim.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:20:52.255Z"
+  },
+  {
+    "id": "9670",
+    "brand": "Jesus",
+    "name": "Jesus Coin (JESUS)",
+    "email": "press@jesus.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:03.040Z"
+  },
+  {
+    "id": "9671",
+    "brand": "Aspecta",
+    "name": "Aspecta (ASP)",
+    "email": "press@aspecta.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:14.115Z"
+  },
+  {
+    "id": "9672",
+    "brand": "Atlas",
+    "name": "Atlas DEX (ATS)",
+    "email": "press@atlas.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:24.918Z"
+  },
+  {
+    "id": "9673",
+    "brand": "Nonos",
+    "name": "NONOS (NOX)",
+    "email": "press@nonos.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:35.842Z"
+  },
+  {
+    "id": "9674",
+    "brand": "Galaxia",
+    "name": "Galaxia (GXA)",
+    "email": "press@galaxia.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:46.834Z"
+  },
+  {
+    "id": "9675",
+    "brand": "Tars",
+    "name": "TARS AI (TAI)",
+    "email": "press@tars.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-25T15:21:57.722Z"
   }
 ]
