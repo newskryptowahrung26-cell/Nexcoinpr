@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Chinese yuan weakens as U.S. chip restrictions spur trade war fears</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Dollar eases as China trade truce lifts yuan, inflation limits losses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/dollar-rises-as-chip-curbs-and-us-strike-on-cuba-hit-risk-appetite</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Dollar rises as chip curbs and US strike on Cuba hit risk appetite</news:title>
     </news:news>
   </url>
 </urlset>
