@@ -9023,5 +9023,125 @@
     "email": "press@toyota.org",
     "cat": "Crypto Token / Coin",
     "sentAt": "2026-12-29T16:06:24.121Z"
+  },
+  {
+    "id": "9740",
+    "brand": "Cumrocket",
+    "name": "CumRocket (CUMMIES)",
+    "email": "press@cumrocket.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:38:59.245Z"
+  },
+  {
+    "id": "9741",
+    "brand": "Whitecoin",
+    "name": "WhiteCoin (XWC)",
+    "email": "press@whitecoin.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:39:10.068Z"
+  },
+  {
+    "id": "9742",
+    "brand": "Apple",
+    "name": "Apple tokenized stock (xStock) (AAPLX)",
+    "email": "press@apple.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:39:21.060Z"
+  },
+  {
+    "id": "9743",
+    "brand": "Ivault",
+    "name": "ivault (IVT)",
+    "email": "press@ivault.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:39:31.823Z"
+  },
+  {
+    "id": "9744",
+    "brand": "Cookie",
+    "name": "Cookie (COOKIE)",
+    "email": "press@cookie.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:39:42.623Z"
+  },
+  {
+    "id": "9745",
+    "brand": "Sweat",
+    "name": "Sweat Economy (SWEAT)",
+    "email": "press@sweat.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:39:53.476Z"
+  },
+  {
+    "id": "9746",
+    "brand": "Looksrare",
+    "name": "LooksRare Token (LOOKS)",
+    "email": "press@looksrare.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:04.561Z"
+  },
+  {
+    "id": "9747",
+    "brand": "Croatian",
+    "name": "Croatian FF Fan Token (VATRENI)",
+    "email": "press@croatian.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:15.357Z"
+  },
+  {
+    "id": "9748",
+    "brand": "Hypergpt",
+    "name": "HyperGPT (HGPT)",
+    "email": "press@hypergpt.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:26.161Z"
+  },
+  {
+    "id": "9749",
+    "brand": "Mysterium",
+    "name": "Mysterium (MYST)",
+    "email": "press@mysterium.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:36.987Z"
+  },
+  {
+    "id": "9751",
+    "brand": "World",
+    "name": "World Friendship Cash Coin (WFCA)",
+    "email": "press@world.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:47.732Z"
+  },
+  {
+    "id": "9752",
+    "brand": "Cointel",
+    "name": "Cointel (COLS)",
+    "email": "press@cointel.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:40:58.754Z"
+  },
+  {
+    "id": "9753",
+    "brand": "AC Milan Fan Token (ACM)",
+    "name": "AC Milan Fan Token (ACM)",
+    "email": "press@ac.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:41:09.536Z"
+  },
+  {
+    "id": "9754",
+    "brand": "Arbdoge",
+    "name": "ArbDoge AI (AIDOGE)",
+    "email": "press@arbdoge.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:41:20.520Z"
+  },
+  {
+    "id": "9755",
+    "brand": "Bitrue",
+    "name": "Bitrue Coin (BTR)",
+    "email": "press@bitrue.org",
+    "cat": "Crypto Token / Coin",
+    "sentAt": "2026-12-30T15:41:31.278Z"
   }
 ]
