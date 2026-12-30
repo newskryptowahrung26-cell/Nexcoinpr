@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-eases-as-china-trade-truce-lifts-yuan-inflation-limits-losses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Dollar eases as China trade truce lifts yuan, inflation limits losses</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/dollar-rises-as-chip-curbs-and-us-strike-on-cuba-hit-risk-appetite</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>Dollar slips in thin trading as Fed minutes loom</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/treasury-yields-rise-for-second-day-as-investors-brace-for-fed-minutes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Treasury yields rise for second day as investors brace for Fed minutes</news:title>
     </news:news>
   </url>
 </urlset>
