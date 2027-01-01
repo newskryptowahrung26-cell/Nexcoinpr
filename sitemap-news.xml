@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.nexcoinpr.agency/news/dollar-slips-in-thin-trading-as-fed-minutes-loom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NexcoinPR</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Dollar slips in thin trading as Fed minutes loom</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.nexcoinpr.agency/news/treasury-yields-rise-for-second-day-as-investors-brace-for-fed-minutes</loc>
     <news:news>
       <news:publication>
@@ -32,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.nexcoinpr.agency/news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NexcoinPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Loonie ends 2026 on a sour note, drops about 5% for the year</news:title>
     </news:news>
   </url>
 </urlset>
